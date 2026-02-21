@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khandelwal Medicos | Jaipur's Premium Pharmacy & Wellness</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Plus+Jakarta+Sans:wght@400;700&display=swap');
+        
+        :root {
+            --primary: #2563eb;
+            --secondary: #0f172a;
+            --accent: #10b981;
+        }
+
+        body { 
+            font-family: 'Inter', sans-serif; 
+            scroll-behavior: smooth;
+        }
+
+        .heading-font { font-family: 'Plus Jakarta Sans', sans-serif; }
+
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .hero-gradient {
+            background: radial-gradient(circle at top right, #eff6ff 0%, #ffffff 100%);
+        }
+
+        .card-hover {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .card-hover:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+
+        .btn-glow:hover {
+            box-shadow: 0 0 20px rgba(37, 99, 235, 0.4);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <nav class="fixed w-full z-50 glass-nav border-b border-slate-100">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="bg-blue-600 p-2 rounded-xl shadow-lg">
+                    <i class="fa-solid fa-house-chimney-medical text-white text-xl"></i>
+                </div>
+                <div>
+                    <span class="block text-xl font-extrabold tracking-tight heading-font leading-none">KHANDELWAL</span>
+                    <span class="text-blue-600 text-sm font-bold tracking-[0.2em]">MEDICOS</span>
+                </div>
+            </div>
+            <div class="hidden lg:flex items-center space-x-10 font-semibold text-slate-600 text-sm">
+                <a href="#home" class="hover:text-blue-600 transition">Home</a>
+                <a href="#services" class="hover:text-blue-600 transition">Services</a>
+                <a href="#reviews" class="hover:text-blue-600 transition">Testimonials</a>
+                <a href="tel:+919261400800" class="bg-blue-600 text-white px-6 py-3 rounded-full hover:bg-blue-700 transition btn-glow flex items-center shadow-lg">
+                    <i class="fa-solid fa-phone-volume mr-2 text-xs"></i> +91 92614 00800
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-gradient pt-40 pb-24">
+        <div class="container mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <div class="inline-flex items-center space-x-2 bg-blue-50 text-blue-700 px-4 py-2 rounded-full text-xs font-bold mb-6 border border-blue-100 uppercase tracking-widest">
+                    <span class="relative flex h-2 w-2">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-blue-600"></span>
+                    </span>
+                    <span>Jaipur's No.1 Health Hub</span>
+                </div>
+                <h1 class="text-5xl lg:text-7xl font-extrabold heading-font leading-[1.1] mb-8">
+                    Your Health, Our <br><span class="text-blue-600 underline decoration-blue-100">Top Priority.</span>
+                </h1>
+                <p class="text-lg text-slate-600 mb-10 max-w-lg leading-relaxed">
+                    Premium pharmacy services with 100% genuine medicines, expert pharmacist guidance, and lightning-fast home delivery in Jaipur.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="https://wa.me/919261400800" class="bg-green-600 text-white px-8 py-5 rounded-2xl font-bold hover:bg-green-700 shadow-xl flex items-center transition-all">
+                        <i class="fab fa-whatsapp mr-3 text-2xl"></i> Upload Prescription
+                    </a>
+                    <div class="flex items-center space-x-4 bg-white p-4 rounded-2xl border border-slate-200">
+                        <div class="flex -space-x-2">
+                            <div class="w-8 h-8 rounded-full border-2 border-white bg-blue-400"></div>
+                            <div class="w-8 h-8 rounded-full border-2 border-white bg-green-400"></div>
+                            <div class="w-8 h-8 rounded-full border-2 border-white bg-purple-400"></div>
+                        </div>
+                        <span class="text-sm font-bold text-slate-700 italic">2.5k+ Happy Clients</span>
+                    </div>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="absolute -z-10 top-0 right-0 w-80 h-80 bg-blue-200 rounded-full mix-blend-multiply filter blur-[80px] opacity-40"></div>
+                <img src="https://images.unsplash.com/photo-1586015555751-63bb77f4322a?auto=format&fit=crop&w=1000&q=80" alt="Pharmacy" class="rounded-[40px] shadow-2xl border-8 border-white">
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-5xl font-extrabold heading-font mb-4">Core Services</h2>
+                <div class="h-1.5 w-20 bg-blue-600 mx-auto rounded-full"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="p-10 rounded-[40px] bg-slate-50 border border-slate-100 card-hover">
+                    <div class="w-14 h-14 bg-blue-600 rounded-2xl flex items-center justify-center text-white mb-6">
+                        <i class="fa-solid fa-truck-fast text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Flash Delivery</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed italic">Get your life-saving medicines delivered at your doorstep within 60-90 minutes across Jaipur.</p>
+                </div>
+                <div class="p-10 rounded-[40px] bg-slate-50 border border-slate-100 card-hover">
+                    <div class="w-14 h-14 bg-green-600 rounded-2xl flex items-center justify-center text-white mb-6">
+                        <i class="fa-solid fa-certificate text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">100% Authentic</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed italic">Every tablet is sourced directly from authorized manufacturers with full GST compliance.</p>
+                </div>
+                <div class="p-10 rounded-[40px] bg-slate-50 border border-slate-100 card-hover">
+                    <div class="w-14 h-14 bg-purple-600 rounded-2xl flex items-center justify-center text-white mb-6">
+                        <i class="fa-solid fa-clock-rotate-left text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Refill Reminder</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed italic">Never run out of your monthly chronic meds. We'll remind and deliver before you finish.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="py-24 bg-slate-900 overflow-hidden relative">
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl lg:text-5xl font-extrabold text-white heading-font mb-4">Voices of Trust</h2>
+                <p class="text-slate-400">Join thousands of satisfied customers in Jaipur</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-slate-800/40 p-6 rounded-3xl border border-slate-700/50 backdrop-blur-sm">
+                    <div class="flex text-yellow-500 mb-4 text-xs">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-slate-300 text-sm mb-6 font-light leading-relaxed">"Best pharmacy in Jaipur. They always have the medicines I need, even for rare heart conditions."</p>
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 bg-gradient-to-tr from-blue-500 to-cyan-400 rounded-full flex items-center justify-center text-white font-bold text-xs">RS</div>
+                        <div class="ml-3">
+                            <h4 class="text-white text-sm font-bold">Rahul Sharma</h4>
+                            <p class="text-[10px] text-slate-500">Verified Buyer</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-slate-800/40 p-6 rounded-3xl border border-slate-700/50">
+                    <p class="text-slate-300 text-sm mb-6">"WhatsApp ordering is amazing. No need to stand in lines anymore. Very professional."</p>
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 bg-green-500 rounded-full flex items-center justify-center text-white font-bold text-xs">PM</div>
+                        <div class="ml-3"><h4 class="text-white text-sm font-bold">Priya Meena</h4><p class="text-[10px] text-slate-500">Regular Customer</p></div>
+                    </div>
+                </div>
+                </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-50 border-t border-slate-200 pt-20 pb-10">
+        <div class="container mx-auto px-6 grid lg:grid-cols-4 gap-12 mb-16">
+            <div class="col-span-2">
+                <div class="flex items-center space-x-3 mb-6">
+                    <div class="bg-blue-600 p-2 rounded-lg text-white"><i class="fa-solid fa-house-chimney-medical"></i></div>
+                    <span class="text-2xl font-bold heading-font">KHANDELWAL MEDICOS</span>
+                </div>
+                <p class="text-slate-500 max-w-sm italic">Serving Jaipur with integrity and care for over 10 years. Your neighborhood pharmacy, now at your fingertips.</p>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6">Contact</h4>
+                <p class="text-slate-500 text-sm mb-2">92614 00800</p>
+                <p class="text-slate-500 text-sm mb-2 italic text-blue-600 font-semibold">Jaipur, Rajasthan</p>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6">Hours</h4>
+                <p class="text-slate-500 text-sm mb-2">Mon - Sat: 9 AM - 10 PM</p>
+                <p class="text-slate-500 text-sm">Sun: 10 AM - 6 PM</p>
+            </div>
+        </div>
+        <div class="text-center text-slate-400 text-xs border-t border-slate-200 pt-10 uppercase tracking-widest">
+            © 2026 Khandelwal Medicos. Crafted for Health.
+        </div>
+    </footer>
+
+    <a href="https://wa.me/919261400800" class="fixed bottom-8 right-8 bg-green-500 text-white w-16 h-16 rounded-2xl flex items-center justify-center shadow-2xl hover:scale-110 transition-all z-50">
+        <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+
+</body>
+</html>
